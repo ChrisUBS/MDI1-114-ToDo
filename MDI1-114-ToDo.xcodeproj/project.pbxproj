@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		8323F9812EE9115E004A0B24 /* MDI1-114-ToDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MDI1-114-ToDo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8323F9812EE9115E004A0B24 /* ToDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		8323F9822EE9115E004A0B24 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8323F9812EE9115E004A0B24 /* MDI1-114-ToDo.app */,
+				8323F9812EE9115E004A0B24 /* ToDo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8323F9802EE9115D004A0B24 /* MDI1-114-ToDo */ = {
+		8323F9802EE9115D004A0B24 /* ToDo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "MDI1-114-ToDo" */;
+			buildConfigurationList = 8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "ToDo" */;
 			buildPhases = (
 				8323F97D2EE9115D004A0B24 /* Sources */,
 				8323F97E2EE9115D004A0B24 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				8323F9832EE9115E004A0B24 /* MDI1-114-ToDo */,
 			);
-			name = "MDI1-114-ToDo";
+			name = ToDo;
 			packageProductDependencies = (
 			);
 			productName = "MDI1-114-ToDo";
-			productReference = 8323F9812EE9115E004A0B24 /* MDI1-114-ToDo.app */;
+			productReference = 8323F9812EE9115E004A0B24 /* ToDo.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -91,6 +91,7 @@
 			knownRegions = (
 				en,
 				Base,
+				"es-419",
 			);
 			mainGroup = 8323F9782EE9115D004A0B24;
 			minimizedProjectReferenceProxies = 1;
@@ -99,7 +100,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8323F9802EE9115D004A0B24 /* MDI1-114-ToDo */,
+				8323F9802EE9115D004A0B24 /* ToDo */,
 			);
 		};
 /* End PBXProject section */
@@ -184,6 +185,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -240,6 +242,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -318,7 +321,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "MDI1-114-ToDo" */ = {
+		8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "ToDo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8323F98D2EE9115E004A0B24 /* Debug */,
