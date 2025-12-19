@@ -26,7 +26,7 @@ struct ContentView: View {
                     }
                 }
             }
-            .navigationTitle("ToDo App")
+            .navigationTitle("PencilTasks")
             .listStyle(.sidebar)
             .toolbar {
                 Button {

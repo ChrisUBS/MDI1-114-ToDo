@@ -18,29 +18,41 @@ struct TaskGroupDetailView: View {
                     GroupStatsView(tasks: groups.tasks)
                 }
                 ForEach($groups.tasks) { $task in
-                    HStack {
-                        Image(systemName: task.isCompleted ? "checkmark.circle.fill" : "circle")
-                            .foregroundStyle(task.isCompleted ? .cyan : .gray)
-                            .onTapGesture {
-                                withAnimation {
-                                    task.isCompleted.toggle()
+                    NavigationLink {
+                        TaskDrawingView(task: $task)
+                    } label: {
+                        HStack {
+                            TaskDrawingPreview(drawingData: task.drawingData)
+                                .frame(width: 60, height: 60)
+                                .background(Color.gray.opacity(0.2))
+                                .clipShape(RoundedRectangle(cornerRadius: 8))
+
+                            Text(task.isCompleted ? "Completed" : "Tap to draw")
+                                .foregroundStyle(task.isCompleted ? .secondary : .primary)
+
+                            Spacer()
+
+                            Image(systemName: task.isCompleted ? "checkmark.circle.fill" : "circle")
+                                .foregroundStyle(task.isCompleted ? .cyan : .gray)
+                                .onTapGesture {
+                                    withAnimation {
+                                        task.isCompleted.toggle()
+                                    }
                                 }
-                            }
-                        
-                        TextField("Task Title", text: $task.title)
-                            .strikethrough(task.isCompleted)
+                        }
                     }
                 }
-                .onDelete { index in
-                    groups.tasks.remove(atOffsets: index)
+                .onDelete { indexSet in
+                    groups.tasks.remove(atOffsets: indexSet)
                 }
             }
         }
+        .ignoresSafeArea(.container, edges: .bottom)
         .navigationTitle(groups.title)
         .toolbar {
             Button("Add Task") {
                 withAnimation {
-                    groups.tasks.append(TaskItem(title: ""))
+                    groups.tasks.append(TaskItem(drawingData: nil))
                 }
             }
         }

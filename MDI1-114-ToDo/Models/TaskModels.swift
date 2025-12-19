@@ -6,10 +6,12 @@
 //
 
 import Foundation
+import PencilKit
 
 struct TaskItem: Identifiable, Hashable, Codable {
     var id = UUID()
-    var title: String
+    // Stores the PencilKit drawing as Data
+    var drawingData: Data?
     var isCompleted: Bool = false
 }
 
@@ -27,16 +29,14 @@ extension TaskGroup {
             title: "Groceries",
             symbolName: "storefront.circle.fill",
             tasks: [
-                TaskItem(title: "Buy Apples"),
-                TaskItem(title: "Buy Milk")
+                TaskItem(drawingData: nil)
             ]
         ),
         TaskGroup(
             title: "Home",
             symbolName: "house.fill",
             tasks: [
-                TaskItem(title: "Walk the dog", isCompleted: true),
-                TaskItem(title: "Clean the kitchen")
+                TaskItem(drawingData: nil, isCompleted: true)
             ]
         )
     ]

@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		8323F9812EE9115E004A0B24 /* ToDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8323F9812EE9115E004A0B24 /* PencilTasks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PencilTasks.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		8323F9822EE9115E004A0B24 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8323F9812EE9115E004A0B24 /* ToDo.app */,
+				8323F9812EE9115E004A0B24 /* PencilTasks.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8323F9802EE9115D004A0B24 /* ToDo */ = {
+		8323F9802EE9115D004A0B24 /* PencilTasks */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "ToDo" */;
+			buildConfigurationList = 8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "PencilTasks" */;
 			buildPhases = (
 				8323F97D2EE9115D004A0B24 /* Sources */,
 				8323F97E2EE9115D004A0B24 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				8323F9832EE9115E004A0B24 /* MDI1-114-ToDo */,
 			);
-			name = ToDo;
+			name = PencilTasks;
 			packageProductDependencies = (
 			);
 			productName = "MDI1-114-ToDo";
-			productReference = 8323F9812EE9115E004A0B24 /* ToDo.app */;
+			productReference = 8323F9812EE9115E004A0B24 /* PencilTasks.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -100,7 +100,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8323F9802EE9115D004A0B24 /* ToDo */,
+				8323F9802EE9115D004A0B24 /* PencilTasks */,
 			);
 		};
 /* End PBXProject section */
@@ -321,7 +321,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "ToDo" */ = {
+		8323F98C2EE9115E004A0B24 /* Build configuration list for PBXNativeTarget "PencilTasks" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8323F98D2EE9115E004A0B24 /* Debug */,
